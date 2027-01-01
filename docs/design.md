@@ -331,3 +331,4 @@ asobo/
 | D5 | 手の絵 | オリジナルの SVG イラスト |
 | D6 | NG の表現 | 差し出した手がそっと下がる |
 | D7 | 確認用 iPhone | あり |
+| D8 | Firebase のロケーション | `asia-northeast1`（東京）。Firestore・Storage・Cloud Functions をそろえる。Storage は東京だと無料枠の対象外だが、アイコン画像だけなので費用はわずか |
